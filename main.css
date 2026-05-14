@@ -1,0 +1,422 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #071b29;
+    color: white;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 100px;
+}
+
+.logo {
+    color: #00e5ff;
+    font-size: 20px;
+    display: flex;
+}
+
+nav a {
+    color: white;
+    margin-left: 25px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 90vh;
+
+}
+
+.left h1 {
+    font-size: 48px;
+
+}
+
+.left h2 {
+    color: #00e5ff;
+    margin-top: 10px;
+}
+
+.left p {
+    margin-top: 10px;
+}
+
+.left button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #00e5ff;
+    border: none;
+    border-radius: 20px;
+    color: black;
+
+}
+
+.loyiha-div{
+    height: 100px;
+}
+
+
+.right{
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.card {
+    width: 250px;
+    background: #1e2a32;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 10px 5px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #bbb;
+}
+
+.card button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    background: #3fd0d4;
+    color: black;
+    border-radius: 20px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+
+
+.highlight {
+    color: #00f2ff;
+    /* "Oilam" so'zi uchun och ko'k rang */
+}
+
+
+
+.title {
+    color: white;
+    /* "Mening" so'zi uchun oq rang */
+    font-family: sans-serif;
+    /* Tekis zamonaviy shrift */
+    font-size: 60px;
+    /* Kattaligi */
+    font-weight: bold;
+    /* Qalin yozuv */
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.father-div {
+    display: flex;
+    gap: 20px;
+}
+
+
+
+
+
+.header-inner {
+    align-items: center;
+    justify-content: space-between;
+    border: solid 1px #252930;
+    text-align: center;
+
+}
+
+.header-inner-inner {
+    width: 1200px;
+    margin-left: 110px;
+    display: flex;
+    color: white;
+    gap: 35px;
+    align-items: center;
+    text-align: center;
+
+}
+
+.pdp {
+    display: flex;
+}
+
+
+
+.animationcha {
+    margin-left: 195px;
+    margin-top: 170px;
+}
+
+.h1cha {
+    color: white;
+    font-size: 60px;
+    font-weight: 450;
+}
+
+.pcha {
+    color: #00EEFF;
+    border-bottom: #00EEFF solid 2px;
+}
+
+.img1 {
+    width: 300px;
+    transition: 0.3s;
+}
+
+
+.img1:hover {
+    transform: scale(1.1);
+}
+
+a {
+    text-decoration: none;
+}
+
+.header-inner-inner-inner {
+    display: flex;
+    gap: 35px;
+}
+
+.snicers1 {
+    transition: 0.5s;
+}
+
+.snicers2 {
+    transition: 0.5s;
+}
+
+.snicers3 {
+    transition: 0.5s;
+}
+
+.snicers4 {
+    transition: 0.5s;
+}
+
+.snicers1:hover {
+    color: red;
+    border-bottom: red solid 2px;
+}
+
+.snicers2:hover {
+    color: yellow;
+    border-bottom: yellow solid 2px;
+}
+
+.snicers3:hover {
+    color: green;
+    border-bottom: green solid 2px;
+}
+
+
+.snicers4:hover {
+    color: purple;
+    border-bottom: purple solid 2px;
+}
+
+.snicers1 {
+    color: white;
+
+}
+
+.snicers2 {
+    color: white;
+
+}
+
+.snicers3 {
+    color: white;
+
+}
+
+.snicers4 {
+    color: white;
+
+}
+
+
+.father-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.cards-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.ota-div {
+    display: flex;
+    gap: 30px;
+    text-align: center;
+}
+
+.div1 {
+    display: flex;
+    gap: 30px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.lyuboy {
+    padding: 90px 0px;
+
+}
+
+.team {
+    display: flex;
+    gap: 30px;
+    perspective: 1000px;
+}
+
+.tilt-card {
+    width: 250px;
+    height: 428px;
+    background: blueviolet;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+
+.tilt-card:hover {
+    transform: rotateX(10deg) rotateY(10deg) scale(1.05);
+}
+
+.fot {
+    text-align: center;
+    padding: 20px;
+}
+
+.div-fot-img {
+    left: 0%;
+    width: 200px;
+    color: cyan;
+    animation: sam 9s linear infinite;
+    position: absolute
+}
+
+.div-fot-left {
+    width: 200px;
+    color: cyan;
+    animation: sam 9s linear infinite;
+    position: absolute;
+    right: 0%;
+    justify-content: end;
+}
+
+@keyframes sam {
+    0% {
+        transform: translateY(-500px) translateX(-45deg) rotate(-40deg) scale(1);
+    }
+
+    25% {
+        transform: translateY(-1000px) scale(0.7);
+    }
+
+    50% {
+        transform: translateY(-2000px) translateX(90deg) rotate(-40deg) scale(0.6);
+    }
+
+    75% {
+        transform: translateY(-5000px) scale(0.7);
+    }
+
+    90% {
+        transform: translateY(-7000px) scale(0.9);
+    }
+
+    100% {
+        transform: translateY(-9000px) scale(1);
+    }
+}
+
+
+.footer {
+    bottom: 0;
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blue  10px;
+    border-top: 1px solid rgb(red, green, blue); 
+
+}
+
+
+.footer h2{
+    color: gold;
+    letter-spacing: 3px;
+}
+
+
+.contact {
+    text-align: center;
+    padding: 80px 20px;
+  }
+
+  .contact-info {
+    margin: 20px 0;
+  }
+
+  .contact-info p {
+    font-size: 18px;
+    margin: 10px 0;
+    color: rgb(85, 252, 85);
+  }
+
+  .tab {
+    margin: auto;
+    margin-top: 20px;
+  }
+
+  .tab th {
+    padding: 15px 30px;
+    border: 1px solid cyan;
+    color: rgb(85, 252, 85);
+    font-size: 18px;
+    transition: 0.3s;
+  }
+
+  .tab th:hover {
+    background:  rgb(47, 0, 255);
+    color: rgb(85, 252, 85);
+    transform: scale(1.05);
+    font-family: 'Courier New', Courier, monospace;
+  }
+
+  
